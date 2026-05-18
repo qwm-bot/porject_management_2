@@ -1,0 +1,240 @@
+[2026-05-10 19:03:58] basic32.py
+Maximum: 423.84 MB
+Time: 0.61 s
+
+[2026-05-10 19:03:59] basic32.py
+Maximum: 426.73 MB
+Time: 0.61 s
+
+[2026-05-10 19:03:59] basic32.py
+Maximum: 426.66 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:00] basic32.py
+Maximum: 412.29 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:00] basic32.py
+Maximum: 417.89 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:01] basic32.py
+Maximum: 417.41 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:02] basic32.py
+Maximum: 409.79 MB
+Time: 0.62 s
+
+[2026-05-10 19:04:02] basic32.py
+Maximum: 421.68 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:03] basic32.py
+Maximum: 414.82 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:03] basic32.py
+Maximum: 417.43 MB
+Time: 0.61 s
+
+[2026-05-10 19:04:06] basic64.py
+Maximum: 808.12 MB
+Time: 2.53 s
+
+[2026-05-10 19:04:09] basic64.py
+Maximum: 807.28 MB
+Time: 2.62 s
+
+[2026-05-10 19:04:11] basic64.py
+Maximum: 808.25 MB
+Time: 2.51 s
+
+[2026-05-10 19:04:14] basic64.py
+Maximum: 808.05 MB
+Time: 2.51 s
+
+[2026-05-10 19:04:16] basic64.py
+Maximum: 808.12 MB
+Time: 2.52 s
+
+[2026-05-10 19:04:19] basic64.py
+Maximum: 808.09 MB
+Time: 2.52 s
+
+[2026-05-10 19:04:21] basic64.py
+Maximum: 808.32 MB
+Time: 2.62 s
+
+[2026-05-10 19:04:24] basic64.py
+Maximum: 808.28 MB
+Time: 2.52 s
+
+[2026-05-10 19:04:26] basic64.py
+Maximum: 808.19 MB
+Time: 2.52 s
+
+[2026-05-10 19:04:29] basic64.py
+Maximum: 808.15 MB
+Time: 2.51 s
+
+[2026-05-10 19:04:29] csr.py
+Maximum: 33.21 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:30] csr.py
+Maximum: 34.10 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:30] csr.py
+Maximum: 33.29 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:30] csr.py
+Maximum: 33.34 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:31] csr.py
+Maximum: 34.12 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:31] csr.py
+Maximum: 34.24 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:31] csr.py
+Maximum: 33.38 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:32] csr.py
+Maximum: 34.14 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:32] csr.py
+Maximum: 33.42 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:33] csr.py
+Maximum: 33.30 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:33] csr+block.py
+Maximum: 45.14 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:34] csr+block.py
+Maximum: 44.78 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:34] csr+block.py
+Maximum: 44.77 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:35] csr+block.py
+Maximum: 44.95 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:35] csr+block.py
+Maximum: 44.59 MB
+Time: 0.50 s
+
+[2026-05-10 19:04:36] csr+block.py
+Maximum: 44.71 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:36] csr+block.py
+Maximum: 45.17 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:37] csr+block.py
+Maximum: 44.73 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:37] csr+block.py
+Maximum: 44.51 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:38] csr+block.py
+Maximum: 44.86 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:38] csr+graph.py
+Maximum: 14.20 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:38] csr+graph.py
+Maximum: 13.97 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:39] csr+graph.py
+Maximum: 14.19 MB
+Time: 0.31 s
+
+[2026-05-10 19:04:39] csr+graph.py
+Maximum: 14.27 MB
+Time: 0.31 s
+
+[2026-05-10 19:04:39] csr+graph.py
+Maximum: 14.15 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:40] csr+graph.py
+Maximum: 14.32 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:40] csr+graph.py
+Maximum: 14.22 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:40] csr+graph.py
+Maximum: 14.12 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:40] csr+graph.py
+Maximum: 14.34 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:41] csr+graph.py
+Maximum: 14.31 MB
+Time: 0.30 s
+
+[2026-05-10 19:04:41] csr+block+graph.py
+Maximum: 29.73 MB
+Time: 0.51 s
+
+[2026-05-10 19:04:42] csr+block+graph.py
+Maximum: 29.80 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:42] csr+block+graph.py
+Maximum: 29.72 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:43] csr+block+graph.py
+Maximum: 29.88 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:43] csr+block+graph.py
+Maximum: 29.81 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:43] csr+block+graph.py
+Maximum: 29.95 MB
+Time: 0.40 s
+
+[2026-05-10 19:04:44] csr+block+graph.py
+Maximum: 29.70 MB
+Time: 0.40 s
+
+[2026-05-10 19:04:44] csr+block+graph.py
+Maximum: 30.34 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:45] csr+block+graph.py
+Maximum: 29.79 MB
+Time: 0.41 s
+
+[2026-05-10 19:04:45] csr+block+graph.py
+Maximum: 29.77 MB
+Time: 0.40 s
+

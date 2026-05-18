@@ -1,0 +1,6 @@
+file: python/basic32.py avg maximum mem: 418.85 MB
+file: python/basic64.py avg maximum mem: 808.08 MB
+file: python/csr.py avg maximum mem: 33.65 MB
+file: python/csr+block.py avg maximum mem: 44.82 MB
+file: python/csr+graph.py avg maximum mem: 14.21 MB
+file: python/csr+block+graph.py avg maximum mem: 29.85 MB

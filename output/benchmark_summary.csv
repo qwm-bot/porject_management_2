@@ -1,0 +1,7 @@
+script,time_s,peak_memory_mb,return_code,res_file
+python/basic32.py,0.66,411.71,0,output\benchmark_res\basic32_Res.txt
+python/basic64.py,2.5274,808.28,0,output\benchmark_res\basic64_Res.txt
+python/csr.py,0.3568,34.3,0,output\benchmark_res\csr_Res.txt
+python/csr+block.py,0.4579,44.58,0,output\benchmark_res\csr+block_Res.txt
+python/csr+graph.py,0.3061,14.3,0,output\benchmark_res\csr+graph_Res.txt
+python/csr+block+graph.py,0.4201,29.7,0,output\benchmark_res\csr+block+graph_Res.txt

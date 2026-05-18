@@ -1,0 +1,83 @@
+[2026-04-30 20:33:08] basic.exe
+Maximum: 1.90 MB
+Time: 2.54 秒
+
+[2026-04-30 20:33:08] basic.exe
+Maximum: 1.91 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:08] basic.exe
+Maximum: 1.91 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:08] basic.exe
+Maximum: 1.91 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.exe
+Maximum: 1.93 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.exe
+Maximum: 1.91 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.exe
+Maximum: 1.92 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.exe
+Maximum: 1.91 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.exe
+Maximum: 1.90 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.exe
+Maximum: 1.89 MB
+Time: 0.12 秒
+
+[2026-04-30 20:33:09] basic.cpp - avg (10 epoches)
+avg mm used: 1.91 MB
+
+[2026-04-30 20:38:05] basic.py
+Maximum: 34.53 MB
+Time: 0.41 s
+
+[2026-04-30 20:38:05] basic.py
+Maximum: 34.05 MB
+Time: 0.31 s
+
+[2026-04-30 20:38:06] basic.py
+Maximum: 34.23 MB
+Time: 0.30 s
+
+[2026-04-30 20:38:06] basic.py
+Maximum: 34.43 MB
+Time: 0.41 s
+
+[2026-04-30 20:38:06] basic.py
+Maximum: 34.28 MB
+Time: 0.31 s
+
+[2026-04-30 20:38:07] basic.py
+Maximum: 34.22 MB
+Time: 0.41 s
+
+[2026-04-30 20:38:07] basic.py
+Maximum: 34.23 MB
+Time: 0.41 s
+
+[2026-04-30 20:38:07] basic.py
+Maximum: 34.24 MB
+Time: 0.41 s
+
+[2026-04-30 20:38:08] basic.py
+Maximum: 34.27 MB
+Time: 0.41 s
+
+[2026-04-30 20:38:08] basic.py
+Maximum: 34.35 MB
+Time: 0.41 s
+

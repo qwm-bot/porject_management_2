@@ -1,0 +1,7 @@
+script,avg_time_s,avg_peak_memory_mb,return_code,res_file
+python/basic32.py,0.6110,250.41,0,output\benchmark_res_memoryuse\basic32_Res.txt
+python/basic64.py,2.5380,591.59,0,output\benchmark_res_memoryuse\basic64_Res.txt
+python/csr.py,0.3660,26.70,0,output\benchmark_res_memoryuse\csr_Res.txt
+python/csr+block.py,0.4990,35.72,0,output\benchmark_res_memoryuse\csr+block_Res.txt
+python/csr+graph.py,0.3020,10.93,0,output\benchmark_res_memoryuse\csr+graph_Res.txt
+python/csr+block+graph.py,0.4170,21.13,0,output\benchmark_res_memoryuse\csr+block+graph_Res.txt
